@@ -1,6 +1,6 @@
 # hello-world
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12345678.svg)](https://doi.org/10.5281/zenodo.12345678)
+[![DOI](https://zenodo.org/badge/github/1500472276.svg)](https://doi.org/10.5281/zenodo.25335731)
 
 
 Practice repository for my Git and GitHub graduation internship: branches, pull requests, issues, releases and citation.
