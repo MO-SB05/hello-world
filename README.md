@@ -10,3 +10,9 @@ Hi, I'm Mohammed Sbaiti, a final-year Computer Science and Technology student at
 - **Currently learning:** Git and GitHub, through my graduation internship
 
 This repository is where I practice branches, pull requests and issues.
+
+## Internship goals
+
+- Record changes with clear commits
+- Propose changes through pull requests
+- Publish a documented and citable project
